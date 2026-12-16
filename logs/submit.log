@@ -1,0 +1,507 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-16T02:49:04+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-16T02:49:04+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001437 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001437 --output ./derivatives bash './code/run.sh' '.' '001437' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001437/draft/dandiset.yaml?versionId=92PNFJlhoSRDJriDtoUP1gnaFLpfi6t4'"...
+2026-12-16T02:49:04+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001437 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_PD_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_T2star_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_T1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-3_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-2_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-4_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_T2star_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_PD_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_T1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-3_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-4_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-4_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-4_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-3_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-4_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-3_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-3_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-2_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-4_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-4_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-3_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-4_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-3_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-2_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-4_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-2_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-3_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-4_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-3_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-2_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-3_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-1_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-3_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-4_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-4_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-5_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-3_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-2_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-1_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-2_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-7_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-6_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-8_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-5_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-7_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-6_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-8_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0_dir-PA_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0_dir-PA_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0_dir-PA_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0_dir-PA_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_T1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_PD_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_T2star_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_PD_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-3_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_T1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_T2star_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-3_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-2_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-3_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-3_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-2_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-2_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-3_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-3_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-1_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-3_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-2_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-3_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-3_VFA.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0_dir-PA_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0_dir-PA_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0_dir-PA_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0_dir-PA_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-2_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-1_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-2_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-3_VFA.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.bval (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.bvec (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-1_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-2_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-3_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-5_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-4_TB1DAM.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-2_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-5_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-1_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-4_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-3_TB1DAM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA1/sub-HCPA1_sessions.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/sub-HCPA2/sub-HCPA2_sessions.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001437/participants.tsv (file) [registered URL]
+action summary:
+  fromkey (ok: 200)
+Registered 200 of 200 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001437 (--missing-file-content=stream, -J 8) ===
+2026-12-16 02:49:12,568 [    INFO] Validating 200 files
+2026-12-16 02:49:12,816 [ WARNING] No BIDS reference root provided.
+2026-12-16 02:49:12,816 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-16 02:49:12,873 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-16 02:49:12,873 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-16 02:49:14,157 [    INFO] [1/200] participants.tsv: 1 issue
+2026-12-16 02:49:14,219 [    INFO] [2/200] dataset_description.json: 1839 issues
+2026-12-16 02:49:14,284 [    INFO] [3/200] sub-HCPA2/sub-HCPA2_sessions.tsv: OK
+2026-12-16 02:49:14,351 [    INFO] [4/200] sub-HCPA1/sub-HCPA1_sessions.tsv: OK
+2026-12-16 02:49:14,419 [    INFO] [5/200] derivatives/Topup_EPIC_B0_B1/dataset_description.json: OK
+2026-12-16 02:49:14,485 [    INFO] [6/200] derivatives/Topup_EPIC_B0/dataset_description.json: OK
+2026-12-16 02:49:14,553 [    INFO] [7/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-2_VFA.json: 1 issue
+2026-12-16 02:49:14,618 [    INFO] [8/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-1_VFA.nii.gz: 28 issues
+2026-12-16 02:49:14,684 [    INFO] [9/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-3_VFA.nii.gz: 28 issues
+2026-12-16 02:49:14,746 [    INFO] [10/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-2_VFA.json: 1 issue
+2026-12-16 02:49:14,812 [    INFO] [11/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-2_VFA.nii.gz: 28 issues
+2026-12-16 02:49:14,888 [    INFO] [12/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-2_VFA.json: 1 issue
+2026-12-16 02:49:14,963 [    INFO] [13/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-1_VFA.json: 1 issue
+2026-12-16 02:49:15,032 [    INFO] [14/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-2_VFA.nii.gz: 28 issues
+2026-12-16 02:49:15,107 [    INFO] [15/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-3_VFA.nii.gz: 28 issues
+2026-12-16 02:49:15,182 [    INFO] [16/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-1_VFA.nii.gz: 28 issues
+2026-12-16 02:49:15,256 [    INFO] [17/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-1_VFA.json: 1 issue
+2026-12-16 02:49:15,330 [    INFO] [18/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-1_VFA.nii.gz: 28 issues
+2026-12-16 02:49:15,401 [    INFO] [19/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-2_VFA.nii.gz: 28 issues
+2026-12-16 02:49:15,476 [    INFO] [20/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-1_VFA.json: 1 issue
+2026-12-16 02:49:15,545 [    INFO] [21/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-3_VFA.json: 1 issue
+2026-12-16 02:49:15,612 [    INFO] [22/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-3_VFA.json: 1 issue
+2026-12-16 02:49:15,689 [    INFO] [23/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-3_VFA.nii.gz: 28 issues
+2026-12-16 02:49:15,757 [    INFO] [24/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-2_VFA.json: 1 issue
+2026-12-16 02:49:15,824 [    INFO] [25/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-3_VFA.nii.gz: 28 issues
+2026-12-16 02:49:15,888 [    INFO] [26/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-1_flip-3_VFA.json: 1 issue
+2026-12-16 02:49:15,954 [    INFO] [27/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-1_VFA.nii.gz: 28 issues
+2026-12-16 02:49:16,018 [    INFO] [28/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-3_flip-2_VFA.nii.gz: 28 issues
+2026-12-16 02:49:16,083 [    INFO] [29/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-2_flip-1_VFA.json: 1 issue
+2026-12-16 02:49:16,149 [    INFO] [30/200] sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_echo-4_flip-3_VFA.json: 1 issue
+2026-12-16 02:49:16,219 [    INFO] [31/200] sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-2_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:16,284 [    INFO] [32/200] sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-4_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:16,348 [    INFO] [33/200] sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-3_TB1DAM.json: 1 issue
+2026-12-16 02:49:16,409 [    INFO] [34/200] sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-5_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:16,475 [    INFO] [35/200] sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-3_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:16,538 [    INFO] [36/200] sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-2_TB1DAM.json: 1 issue
+2026-12-16 02:49:16,602 [    INFO] [37/200] sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-1_TB1DAM.json: 1 issue
+2026-12-16 02:49:16,667 [    INFO] [38/200] sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-5_TB1DAM.json: 1 issue
+2026-12-16 02:49:16,732 [    INFO] [39/200] sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-4_TB1DAM.json: 1 issue
+2026-12-16 02:49:16,793 [    INFO] [40/200] sub-HCPA2/ses-MRI/fmap/sub-HCPA2_ses-MRI_flip-1_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:16,860 [    INFO] [41/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:16,924 [    INFO] [42/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0_dir-PA_dwi.nii.gz: 29 issues
+2026-12-16 02:49:16,991 [    INFO] [43/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:17,058 [    INFO] [44/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:17,125 [    INFO] [45/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:17,189 [    INFO] [46/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0_dir-PA_dwi.json: 1 issue
+2026-12-16 02:49:17,255 [    INFO] [47/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:17,321 [    INFO] [48/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:17,386 [    INFO] [49/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:17,454 [    INFO] [50/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:17,522 [    INFO] [51/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:17,587 [    INFO] [52/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:17,652 [    INFO] [53/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:17,718 [    INFO] [54/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:17,785 [    INFO] [55/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:17,853 [    INFO] [56/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:17,917 [    INFO] [57/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:17,983 [    INFO] [58/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:18,047 [    INFO] [59/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:18,113 [    INFO] [60/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:18,182 [    INFO] [61/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:18,248 [    INFO] [62/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:18,312 [    INFO] [63/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:18,377 [    INFO] [64/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:18,444 [    INFO] [65/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:18,508 [    INFO] [66/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:18,574 [    INFO] [67/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:18,638 [    INFO] [68/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0_dir-PA_dwi.bvec: OK
+2026-12-16 02:49:18,704 [    INFO] [69/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:18,769 [    INFO] [70/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:18,837 [    INFO] [71/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:18,902 [    INFO] [72/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:18,966 [    INFO] [73/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:19,030 [    INFO] [74/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:19,097 [    INFO] [75/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:19,161 [    INFO] [76/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:19,225 [    INFO] [77/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b0_dir-PA_dwi.bval: OK
+2026-12-16 02:49:19,288 [    INFO] [78/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:19,351 [    INFO] [79/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:19,417 [    INFO] [80/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:19,488 [    INFO] [81/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:19,553 [    INFO] [82/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:19,616 [    INFO] [83/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:19,679 [    INFO] [84/200] sub-HCPA2/ses-MRI/dwi/sub-HCPA2_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:19,750 [    INFO] [85/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-1_VFA.json: 1 issue
+2026-12-16 02:49:19,813 [    INFO] [86/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-4_VFA.json: 1 issue
+2026-12-16 02:49:19,880 [    INFO] [87/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-4_VFA.json: 1 issue
+2026-12-16 02:49:19,947 [    INFO] [88/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-2_VFA.nii.gz: 28 issues
+2026-12-16 02:49:20,017 [    INFO] [89/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-3_VFA.nii.gz: 28 issues
+2026-12-16 02:49:20,082 [    INFO] [90/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-1_VFA.json: 1 issue
+2026-12-16 02:49:20,146 [    INFO] [91/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-2_VFA.json: 1 issue
+2026-12-16 02:49:20,212 [    INFO] [92/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-4_VFA.json: 1 issue
+2026-12-16 02:49:20,279 [    INFO] [93/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-2_VFA.json: 1 issue
+2026-12-16 02:49:20,342 [    INFO] [94/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-2_VFA.nii.gz: 28 issues
+2026-12-16 02:49:20,408 [    INFO] [95/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-4_VFA.nii.gz: 28 issues
+2026-12-16 02:49:20,472 [    INFO] [96/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-4_VFA.nii.gz: 28 issues
+2026-12-16 02:49:20,542 [    INFO] [97/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-2_VFA.nii.gz: 28 issues
+2026-12-16 02:49:20,612 [    INFO] [98/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-3_VFA.nii.gz: 28 issues
+2026-12-16 02:49:20,676 [    INFO] [99/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-3_VFA.json: 1 issue
+2026-12-16 02:49:20,739 [    INFO] [100/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-1_VFA.nii.gz: 28 issues
+2026-12-16 02:49:20,802 [    INFO] [101/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-1_VFA.json: 1 issue
+2026-12-16 02:49:20,872 [    INFO] [102/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-4_VFA.nii.gz: 28 issues
+2026-12-16 02:49:20,936 [    INFO] [103/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-1_VFA.nii.gz: 28 issues
+2026-12-16 02:49:21,002 [    INFO] [104/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-3_VFA.json: 1 issue
+2026-12-16 02:49:21,066 [    INFO] [105/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-3_VFA.json: 1 issue
+2026-12-16 02:49:21,135 [    INFO] [106/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-2_VFA.json: 1 issue
+2026-12-16 02:49:21,199 [    INFO] [107/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-1_VFA.nii.gz: 28 issues
+2026-12-16 02:49:21,265 [    INFO] [108/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-2_VFA.json: 1 issue
+2026-12-16 02:49:21,330 [    INFO] [109/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-2_VFA.nii.gz: 28 issues
+2026-12-16 02:49:21,395 [    INFO] [110/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-3_VFA.json: 1 issue
+2026-12-16 02:49:21,460 [    INFO] [111/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-1_VFA.json: 1 issue
+2026-12-16 02:49:21,523 [    INFO] [112/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-4_VFA.nii.gz: 28 issues
+2026-12-16 02:49:21,587 [    INFO] [113/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-3_flip-4_VFA.json: 1 issue
+2026-12-16 02:49:21,649 [    INFO] [114/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-4_flip-1_VFA.nii.gz: 28 issues
+2026-12-16 02:49:21,715 [    INFO] [115/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-1_flip-3_VFA.nii.gz: 28 issues
+2026-12-16 02:49:21,780 [    INFO] [116/200] sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_echo-2_flip-3_VFA.nii.gz: 28 issues
+2026-12-16 02:49:21,846 [    INFO] [117/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-4_TB1DAM.json: 1 issue
+2026-12-16 02:49:21,911 [    INFO] [118/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-1_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:21,976 [    INFO] [119/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-3_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:22,040 [    INFO] [120/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-7_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:22,105 [    INFO] [121/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-7_TB1DAM.json: 1 issue
+2026-12-16 02:49:22,167 [    INFO] [122/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-5_TB1DAM.json: 1 issue
+2026-12-16 02:49:22,236 [    INFO] [123/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-3_TB1DAM.json: 1 issue
+2026-12-16 02:49:22,298 [    INFO] [124/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-8_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:22,362 [    INFO] [125/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-1_TB1DAM.json: 1 issue
+2026-12-16 02:49:22,428 [    INFO] [126/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-6_TB1DAM.json: 1 issue
+2026-12-16 02:49:22,493 [    INFO] [127/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-5_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:22,560 [    INFO] [128/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-2_TB1DAM.json: 1 issue
+2026-12-16 02:49:22,623 [    INFO] [129/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-4_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:22,686 [    INFO] [130/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-8_TB1DAM.json: 1 issue
+2026-12-16 02:49:22,751 [    INFO] [131/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-6_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:22,813 [    INFO] [132/200] sub-HCPA1/ses-MRI/fmap/sub-HCPA1_ses-MRI_flip-2_TB1DAM.nii.gz: 26 issues
+2026-12-16 02:49:22,880 [    INFO] [133/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:22,942 [    INFO] [134/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:23,006 [    INFO] [135/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:23,071 [    INFO] [136/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:23,136 [    INFO] [137/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:23,200 [    INFO] [138/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:23,267 [    INFO] [139/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:23,332 [    INFO] [140/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:23,399 [    INFO] [141/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:23,465 [    INFO] [142/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:23,529 [    INFO] [143/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:23,594 [    INFO] [144/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:23,655 [    INFO] [145/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:23,721 [    INFO] [146/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:23,786 [    INFO] [147/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:23,848 [    INFO] [148/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:23,914 [    INFO] [149/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:23,976 [    INFO] [150/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0_dir-PA_dwi.bvec: OK
+2026-12-16 02:49:24,039 [    INFO] [151/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:24,101 [    INFO] [152/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:24,165 [    INFO] [153/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:24,228 [    INFO] [154/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:24,292 [    INFO] [155/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0_dir-PA_dwi.json: 1 issue
+2026-12-16 02:49:24,354 [    INFO] [156/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b60p0k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:24,419 [    INFO] [157/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:24,483 [    INFO] [158/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:24,552 [    INFO] [159/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0_dir-PA_dwi.bval: OK
+2026-12-16 02:49:24,615 [    INFO] [160/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b31p3k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:24,678 [    INFO] [161/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:24,741 [    INFO] [162/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:24,805 [    INFO] [163/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0_dir-PA_dwi.nii.gz: 29 issues
+2026-12-16 02:49:24,870 [    INFO] [164/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b11p8k64dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:24,935 [    INFO] [165/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b0p4k6dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:24,998 [    INFO] [166/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b39p8k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:25,061 [    INFO] [167/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.bval: OK
+2026-12-16 02:49:25,127 [    INFO] [168/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:25,189 [    INFO] [169/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:25,252 [    INFO] [170/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:25,317 [    INFO] [171/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b4p0k32dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:25,380 [    INFO] [172/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:25,444 [    INFO] [173/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b49p4k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:25,506 [    INFO] [174/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b17p3k64dir_dir-AP_dwi.nii.gz: 29 issues
+2026-12-16 02:49:25,573 [    INFO] [175/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b23p7k64dir_dir-AP_dwi.json: 1 issue
+2026-12-16 02:49:25,637 [    INFO] [176/200] sub-HCPA1/ses-MRI/dwi/sub-HCPA1_ses-MRI_acq-b7p4k32dir_dir-AP_dwi.bvec: OK
+2026-12-16 02:49:25,699 [    INFO] [177/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_T1_VFA.nii.gz: OK
+2026-12-16 02:49:25,763 [    INFO] [178/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-2_VFA.json: OK
+2026-12-16 02:49:25,825 [    INFO] [179/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-3_VFA.json: OK
+2026-12-16 02:49:25,891 [    INFO] [180/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_T1_VFA.json: OK
+2026-12-16 02:49:25,953 [    INFO] [181/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-3_VFA.nii.gz: OK
+2026-12-16 02:49:26,017 [    INFO] [182/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-2_VFA.nii.gz: OK
+2026-12-16 02:49:26,078 [    INFO] [183/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-4_VFA.json: OK
+2026-12-16 02:49:26,141 [    INFO] [184/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_T2star_VFA.json: OK
+2026-12-16 02:49:26,203 [    INFO] [185/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_PD_VFA.nii.gz: OK
+2026-12-16 02:49:26,267 [    INFO] [186/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_T2star_VFA.nii.gz: OK
+2026-12-16 02:49:26,333 [    INFO] [187/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_PD_VFA.json: OK
+2026-12-16 02:49:26,396 [    INFO] [188/200] derivatives/Topup_EPIC_B0_B1/sub-HCPA1/ses-MRI/anat/sub-HCPA1_ses-MRI_flip-4_VFA.nii.gz: OK
+2026-12-16 02:49:26,464 [    INFO] [189/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_PD_VFA.nii.gz: OK
+2026-12-16 02:49:26,525 [    INFO] [190/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_T1_VFA.json: OK
+2026-12-16 02:49:26,589 [    INFO] [191/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_T1_VFA.nii.gz: OK
+2026-12-16 02:49:26,654 [    INFO] [192/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_PD_VFA.json: OK
+2026-12-16 02:49:26,719 [    INFO] [193/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_T2star_VFA.json: OK
+2026-12-16 02:49:26,781 [    INFO] [194/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-1_VFA.json: OK
+2026-12-16 02:49:26,847 [    INFO] [195/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-3_VFA.json: OK
+2026-12-16 02:49:26,913 [    INFO] [196/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-2_VFA.json: OK
+2026-12-16 02:49:26,977 [    INFO] [197/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-2_VFA.nii.gz: OK
+2026-12-16 02:49:27,039 [    INFO] [198/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-1_VFA.nii.gz: OK
+2026-12-16 02:49:27,103 [    INFO] [199/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_T2star_VFA.nii.gz: OK
+2026-12-16 02:49:27,162 [    INFO] [200/200] derivatives/Topup_EPIC_B0/sub-HCPA2/ses-MRI/anat/sub-HCPA2_ses-MRI_flip-3_VFA.nii.gz: OK
+2026-12-16 02:49:27,193 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 2039
+By severity:
+  ERROR: 279
+  HINT: 1560
+  INFO: 200
+By validator:
+  bids-validator-deno: 1838
+  dandi: 201
+By standard:
+  BIDS: 1838
+  DANDI-LAYOUT: 201
+2026-12-16 02:49:27,194 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.49.10Z-3873.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-16 02:49:27,978 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.49.27Z-12533.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001437/001437/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001437/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-16T02:49:32+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001437 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001437 --output ./derivatives bash './code/run.sh' '.' '001437' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001437/draft/dandiset.yaml?versionId=92PNFJlhoSRDJriDtoUP1gnaFLpfi6t4'
+Log files location: ./logs/duct_
+Wall Clock Time: 28.241 sec
+Memory Peak Usage (RSS): 593.1 MB
+Memory Average Usage (RSS): 257.2 MB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 160.4 GB
+Memory Peak Percentage: 3.30%
+Memory Average Percentage: 1.28%
+CPU Peak Usage: 407.20%
+Average CPU Usage: 69.66%
+
